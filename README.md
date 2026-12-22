@@ -7,7 +7,7 @@
 ![Slicers](https://img.shields.io/badge/Slicers-4F7F7A?style=for-the-badge)
 ![Data Visualization](https://img.shields.io/badge/Data%20Visualization-6F9C97?style=for-the-badge)
 
-[![Download](https://img.shields.io/badge/⬇️%20Download%20the%20.pbix%20file-F2C811?style=for-the-badge&labelColor=1F3A37)](powerbi/data_jobs_dashboard.pbix)
+[![Download](https://img.shields.io/badge/⬇️%20Download%20the%20.pbix%20file-F2C811?style=for-the-badge&labelColor=1F3A37)](powerbi/Data%20Jobs%20Dashboard.pbix)
 
 </div>
 
@@ -71,7 +71,7 @@ This Power BI report explores about **479,000 data job postings from 2024**. I b
 |---|---|
 | **Data Jobs Dashboard** | Job title slicer, KPI cards (job count, star rating, median salaries), a line chart with trend line for 2024, a scatter plot of hourly against yearly pay with a trend line, a bar chart of job counts, and a table with data bars and trend sparklines |
 | **Job Title Drill Through** | Gauges for median pay, donut charts for work from home, degree mention and health insurance, a world map of job locations, a bar chart of posting platforms, and a treemap of schedule types |
-| **Practice pages** | Pages where I tried out chart types, maps, tables, cards, and slicers while working through the course |
+
 
 ---
 
